@@ -1,0 +1,26 @@
+{
+  "name": "gh-flow",
+  "scripts": {
+    "prepare": "pnpm --package husky@9.1.7 dlx husky",
+    "create-deployment-branch": "tsx ./src/cli.ts create-deployment-branch",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@octokit/core": "^7.0.6",
+    "@types/node": "^25.3.3",
+    "@typescript/native-preview": "^7.0.0-dev",
+    "cac": "^7.0.0",
+    "consola": "^3.4.2",
+    "lint-staged": "^16.3.1",
+    "oxfmt": "^0.35.0",
+    "oxlint": "^1.50.0",
+    "oxlint-tsgolint": "^0.15.0",
+    "tsx": "^4.21.0",
+    "vitest": "^4.0.18"
+  },
+  "lint-staged": {
+    "*.{ts,tsx,js,jsx,mjs,cjs}": "oxlint --type-aware --quiet",
+    "*.{ts,tsx,json,jsonc,md,yaml}": "oxfmt --write"
+  },
+  "packageManager": "pnpm@10.29.2+sha512.bef43fa759d91fd2da4b319a5a0d13ef7a45bb985a3d7342058470f9d2051a3ba8674e629672654686ef9443ad13a82da2beb9eeb3e0221c87b8154fff9d74b8"
+}

@@ -1,0 +1,63 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["eslint", "typescript", "unicorn", "react", "oxc", "jsdoc", "import"],
+  "categories": {
+    "suspicious": "deny",
+    "correctness": "deny"
+  },
+  "rules": {
+    "react/exhaustive-deps": "allow",
+    "import/no-relative-parent-imports": "allow",
+    "react/jsx-filename-extension": ["error", { "extensions": [".tsx"] }],
+    "oxc/no-optional-chaining": "allow",
+    "oxc/no-async-await": "allow",
+    "oxc/no-rest-spread-properties": "allow",
+    "react/react-in-jsx-scope": "allow",
+    "complexity": "allow",
+    "no-use-before-define": ["error", { "functions": false }],
+    "no-undefined": "allow",
+    "import/no-unassigned-import": "allow"
+  },
+  "settings": {
+    "jsx-a11y": {
+      "polymorphicPropName": null,
+      "components": {},
+      "attributes": {}
+    },
+    "next": {
+      "rootDir": []
+    },
+    "react": {
+      "formComponents": [],
+      "linkComponents": [],
+      "version": null,
+      "componentWrapperFunctions": []
+    },
+
+    "jsdoc": {
+      "ignorePrivate": false,
+      "ignoreInternal": false,
+      "ignoreReplacesDocs": true,
+      "overrideReplacesDocs": true,
+      "augmentsExtendsReplacesDocs": false,
+      "implementsReplacesDocs": false,
+      "exemptDestructuredRootsFromChecks": false,
+      "tagNamePreference": {}
+    },
+    "vitest": {
+      "typecheck": false
+    }
+  },
+  "env": {
+    "builtin": true
+  },
+  "globals": {},
+  "ignorePatterns": [
+    ".codex/**",
+    ".claude/skills/**",
+    ".agents/skills/**",
+    "worker-configuration.d.ts",
+    "app/routeTree.gen.ts",
+    "**/*.test.ts"
+  ]
+}

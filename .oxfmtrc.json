@@ -1,0 +1,17 @@
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "sortImports": {},
+  "sortPackageJson": {},
+  "sortTailwindcss": {
+    "stylesheet": "app/tailwind.css"
+  },
+  "ignorePatterns": [
+    ".codex/**",
+    ".claude/skills/**",
+    ".agents/skills/**",
+    "worker-configuration.d.ts",
+    "app/routeTree.gen.ts",
+    "migrations/meta/*.json",
+    "pnpm-lock.yaml"
+  ]
+}
